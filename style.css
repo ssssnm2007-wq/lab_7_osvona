@@ -1,0 +1,92 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f0f4f8;
+  color: #1f2d3d;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: linear-gradient(135deg, #0ea5e9, #14b8a6);
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 { font-size: 1.8rem; margin-bottom: 8px; }
+header p { opacity: 0.85; }
+
+main {
+  flex: 1;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.card h2 { font-size: 1.1rem; color: #0ea5e9; margin-bottom: 6px; }
+.desc { font-size: 0.9rem; color: #64748b; margin-bottom: 14px; }
+
+input[type="text"], input[type="number"] {
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  margin: 0 8px 8px 0;
+  min-width: 160px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
+}
+
+label { display: inline-block; margin-right: 16px; font-size: 0.95rem; cursor: pointer; }
+
+button {
+  background: #0ea5e9;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover { background: #0284c7; }
+
+.result {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #f1f5f9;
+  border-left: 4px solid #0ea5e9;
+  border-radius: 6px;
+  font-family: 'Consolas', monospace;
+  font-size: 0.95rem;
+  min-height: 20px;
+  word-break: break-word;
+}
+
+.result.error { border-left-color: #dc2626; color: #dc2626; }
+
+footer { text-align: center; padding: 20px; font-size: 0.85rem; color: #94a3b8; }
+
+@media (max-width: 600px) {
+  header h1 { font-size: 1.4rem; }
+  input[type="text"], input[type="number"] { width: 100%; min-width: 0; margin-right: 0; }
+  button { width: 100%; margin-top: 4px; }
+}

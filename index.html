@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаб. №7 — Вариант 5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Лабораторная работа №7</h1>
+    <p>Простые скрипты — Вариант 5</p>
+  </header>
+
+  <main>
+    <!-- 1. Числа -->
+    <section class="card">
+      <h2>1. Числа: sumThree(a, b, c)</h2>
+      <p class="desc">Возвращает сумму трёх чисел.</p>
+      <input type="number" id="p-a" placeholder="a" value="1">
+      <input type="number" id="p-b" placeholder="b" value="2">
+      <input type="number" id="p-c" placeholder="c" value="3">
+      <button onclick="runSumThree()">Сложить</button>
+      <div class="result" id="res-sumthree"></div>
+    </section>
+
+    <!-- 2. Строки -->
+    <section class="card">
+      <h2>2. Строки: lastChar(str)</h2>
+      <p class="desc">Возвращает последний символ строки.</p>
+      <input type="text" id="s-str" placeholder="строка" value="привет">
+      <button onclick="runLastChar()">Последний символ</button>
+      <div class="result" id="res-lastchar"></div>
+    </section>
+
+    <!-- 3. Булевы -->
+    <section class="card">
+      <h2>3. Булевы: isTrue(value)</h2>
+      <p class="desc">Возвращает true, только если передано именно булево true.</p>
+      <input type="text" id="b-value" placeholder="значение (true / false / 1 / 0)" value="true">
+      <button onclick="runIsTrue()">Проверить</button>
+      <div class="result" id="res-istrue"></div>
+    </section>
+
+    <!-- 4. Объекты -->
+    <section class="card">
+      <h2>4. Объекты: isEqual(obj1, obj2)</h2>
+      <p class="desc">Возвращает true, если объекты идентичны (по содержимому).</p>
+      <input type="text" id="o-obj1" placeholder="obj1 (JSON)" value='{"a":1,"b":2}'>
+      <input type="text" id="o-obj2" placeholder="obj2 (JSON)" value='{"a":1,"b":2}'>
+      <button onclick="runIsEqual()">Сравнить</button>
+      <div class="result" id="res-isequal"></div>
+    </section>
+
+    <!-- 5. Массивы -->
+    <section class="card">
+      <h2>5. Массивы: contains(array, element)</h2>
+      <p class="desc">Проверяет, есть ли элемент в массиве.</p>
+      <input type="text" id="a-array" placeholder="элементы через запятую" value="1, 2, 3">
+      <input type="text" id="a-element" placeholder="элемент" value="2">
+      <button onclick="runContains()">Проверить</button>
+      <div class="result" id="res-contains"></div>
+    </section>
+
+    <!-- 6. forEach -->
+    <section class="card">
+      <h2>6. forEach: toUpperCase(array)</h2>
+      <p class="desc">Выводит строки массива в верхнем регистре в консоль (через forEach).</p>
+      <input type="text" id="f-array" placeholder="строки через запятую" value="hello, world">
+      <button onclick="runToUpperCase()">В верхний регистр</button>
+      <div class="result" id="res-touppercase"></div>
+    </section>
+
+    <!-- 7. map -->
+    <section class="card">
+      <h2>7. map: numbersToStrings(array)</h2>
+      <p class="desc">Преобразует числа массива в строки и возвращает новый массив (через map).</p>
+      <input type="text" id="m-array" placeholder="числа через запятую" value="1, 2, 3">
+      <button onclick="runNumbersToStrings()">Преобразовать</button>
+      <div class="result" id="res-numberstostrings"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Вариант 5 · Числа 1 · Строки 1 · Булевы 2 · Объекты 3 · Массивы 2 · forEach 3 · map 5</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
